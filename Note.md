@@ -35,7 +35,7 @@ If a directory path is specified, the player will start with that as the active 
 -r, -n and -m each activate the "repeat", "auto-next" and "mix" play modes respectively. If one of the latter two are specified, the player will automatically select a new song to play on launch (meaning if you combine them with a song path, odds are a different song will play instead - it's recommended to stick with a directory (or no) path when using them).
 
 ###As an API
-Documentation of Note's API functions is available within the [script file itself](http://pastebin.com/Zs0JAs1b). Further explanation can be found in [http://www.computercraft.info/forums2/index.php?/topic/19357-mc164cc163-moarperipherals/page__view__findpost__p__187182 this post].
+Documentation of Note's API functions is available within the [script file itself](http://pastebin.com/Zs0JAs1b). Further explanation can be found in [this post](http://www.computercraft.info/forums2/index.php?/topic/19357-mc164cc163-moarperipherals/page__view__findpost__p__187182).
 
 ##Videos
 * [Demo video by Bomb Bloke](http://youtu.be/Yk10LHMvIfU)
