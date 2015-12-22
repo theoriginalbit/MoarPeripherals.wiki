@@ -4,7 +4,7 @@
 | ID No.: 3470 |
 | Name: MoarPeripherals:blockPlayerDetector |
 
-The '''Player Detector''' is a peripheral block that fires a player event on all connected computers when used (right-clicked) by a player. The event includes the name/side of the Player Detector as the first parameter, and the username of the player that triggered it as the second.
+The **Player Detector** is a peripheral block that fires a player event on all connected computers when used (right-clicked) by a player. The event includes the name/side of the Player Detector as the first parameter, and the username of the player that triggered it as the second.
 
 This MoarPeripherals version of the Player Detector is similar to that seen in the MiscPeripherals mod (which is only compatible with older builds of ComputerCraft). The peripheral itself offers no functions (instead simply triggering events), and thus there is no need to wrap it.
 
