@@ -1,5 +1,11 @@
 ![Logo](https://cloud.githubusercontent.com/assets/12162603/11949677/b3f4abd2-a8d5-11e5-9da4-26e79d1fd7e3.png)
 
-'''MoarPeripherals''' is a community-driven addon mod developed for [ComputerCraft](http://www.computercraft.info). The aim of the mod was to replace the void left by the discontinued [MiscPeripherals](http://www.computercraft.info/forums2/index.php?/topic/4587-), however it quickly changed into a mod for the community. While it does include some of the best peripherals that were added by MiscPeripherals, each and every one of them has been improved upon to make their usage even more powerful and intuitive. It should also be noted that several of the original ideas in MiscPeripherals have been extensively and adequately covered by other very popular mods, such as OpenPeripheral, therefore they were not seen fit for implementation in MoarPeripherals. The idea of giving users control over which blocks should be enabled and their various settings was a feature that definitely remained from MiscPeripherals; with every block and almost every setting being configurable for the entire mod the power is in your hands!
- 
-The project has been headed by [theoriginalbit](http://theoriginalbit.com), but development is currently halted. Still, the mod is open-source (Apache v2 license), for any to work on.
+[Latest beta (for MC 1.7.10 / CC 1.7+)](http://thatcraniumguy.net:8081/job/MoarPeripherals%20for%20Minecraft%201.7/)<br>
+[Latest stable - 1.53 (for MC 1.7.10 / CC 1.7+)](http://minecraft.curseforge.com/projects/moarperipherals/files/2241664)<br>
+[Latest stable - 1.5 (for MC 1.6.4 / CC 1.63)](http://minecraft.curseforge.com/projects/moarperipherals/files/2241660)
+
+**MoarPeripherals** is an addon mod developed for [ComputerCraft](http://www.computercraft.info), aimed at filling the hole left by the discontinued [MiscPeripherals](http://www.computercraft.info/forums2/index.php?/topic/4587-) mod.
+
+It doesn't include all blocks from its older cousin (as other mods, eg OpenPeripheral, have already covered many), but those it does have are improved and configurable. MoarPeripherals also offers some new content of its own (see this wiki's sidebar for details).
+
+Development has been headed by [theoriginalbit](http://theoriginalbit.com), but is currently halted. Still, the project is open-source (Apache v2 license), free for any to work on.
