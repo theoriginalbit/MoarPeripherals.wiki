@@ -14,8 +14,9 @@ A selection of extra songs (those bundled with Note Block Studio) can be downloa
 
 ![Note](https://cloud.githubusercontent.com/assets/12162603/11954564/cd0538d0-a8fd-11e5-9b85-898c098d3edd.png)
 
-##Usage
-###As a script
+## Usage
+
+### As a script
 Move up/down the list by either clicking on songs, using the mouse wheel, or via the directions on your keyboard. To start playback of the highlighted song, either click it, hit space/enter, or use the play button up top. (The latter toggles pause status if you already have a song loaded.)
 
 The buttons to the right/left of the play/pause button skip forward/back, respectively. Skipping back will go to the start of your song, or if already ''at'' the start, then to the previous song (a history of up to 32 tracks is recorded). Skipping forward will start a new song according to your play mode selection (up the top right).
@@ -34,10 +35,10 @@ If a directory path is specified, the player will start with that as the active 
 
 -r, -n and -m each activate the "repeat", "auto-next" and "mix" play modes respectively. If one of the latter two are specified, the player will automatically select a new song to play on launch (meaning if you combine them with a song path, odds are a different song will play instead - it's recommended to stick with a directory (or no) path when using them).
 
-###As an API
+### As an API
 Documentation of Note's API functions is available within the [script file itself](http://pastebin.com/Zs0JAs1b). Further explanation can be found in [this post](http://www.computercraft.info/forums2/index.php?/topic/19357-mc164cc163-moarperipherals/page__view__findpost__p__187182).
 
-##Videos
+## Videos
 * [Demo video by Bomb Bloke](http://youtu.be/Yk10LHMvIfU)
 * [Computers with Cranium talk](http://youtu.be/INn-SvxJEmM)
 * [Example of Note being called by another script](http://youtu.be/9dHwvWWfV-0) ([BBTetris](http://www.computercraft.info/forums2/index.php?/topic/15878-bbtetris))
